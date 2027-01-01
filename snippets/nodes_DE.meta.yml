@@ -144,14 +144,14 @@ proxies:
   sni: de.xn--ehqa22b.site
   tls: false
   type: hysteria2
-- name: 'Telegram@vpnjey #16'
+- name: 🇩🇪254894 | ⚡️Telegram = t.me/S...
   obfs: salamander
-  obfs-password: Telegram@vpnjey
-  password: vpnjeY
-  port: 36264
-  server: 179.61.138.145
+  obfs-password: DuyU1j1JaA426Xyo3yowNl1BWmghYQC2
+  password: 582a847f01e579fdf56d299f5ea7e080bb40988b434bd5b63c6f36175d2742fe
+  port: 31443
+  server: 172.104.203.43
   skip-cert-verify: true
-  sni: de2.jey.cc.cd
+  sni: api.push.apple.com
   tls: false
   type: hysteria2
 - cipher: chacha20-ietf-poly1305
@@ -161,24 +161,6 @@ proxies:
   server: a-3f5364904830.cuivert.ir
   type: ss
   udp: true
-- name: 🇩🇪 德国2|@ripaojiedian
-  network: tcp
-  port: 2080
-  server: 2a01:4f8:1c1b:1635::1
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-- flow: ''
-  name: 德国2|@ripaojiedian
-  network: tcp
-  port: 2080
-  server: 2a01:4f8:1c1b:1635::1
-  tls: false
-  type: vless
-  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
 - name: DE_speednode_0003
   port: 443
   server: 159.69.94.125
